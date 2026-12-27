@@ -71,8 +71,10 @@ agree. Some documents and scripts still mention these files. With them, in WSL:
 Our own work (the changes to the game, the tools and the documents) was built with Claude, from Anthropic, under the maintainer's
 supervision. It may be used by asking for permission and quoting the source.
 
-The rest is not ours, and these terms do not cover it. The patch is built on the Body Harvest decompilation by jaytheham and LunarLaurus, which
-has no license, so ask them about their code. The tests run in `ares-test`, which comes with the decompilation. The game belongs to its owners.
+The rest is not ours, and these terms do not cover it. The patch is built on the
+[Body Harvest decompilation](https://github.com/jaytheham/body-harvest-decompilation) by jaytheham and LunarLaurus. It has no license today. If
+its authors change that or set terms, we will change whatever they require here. The tests run in `ares-test`, which comes with the
+decompilation. The game belongs to its owners.
 
 ## Credits
 - **[body-harvest-decompilation](https://github.com/jaytheham/body-harvest-decompilation)** by jaytheham and LunarLaurus: the complete source
