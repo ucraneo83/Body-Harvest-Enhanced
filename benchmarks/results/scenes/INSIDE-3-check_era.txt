@@ -1,0 +1,5 @@
+outdoors after 21 presses, 1270 refreshes
+done: 3099 steps, boarded 0 types: none; put in directly: none
+interiors entered 14, left 14, without the walk to the door 0; boss 0 steps, parts killed 0, ending 0 steps; screens opened 0, 4 pictures
+self-check: terrain 324 runs (309 fading, 108 game-over tints), wrong points 0; sky colours wrong 0 of 4096; visibility 1157052 tests, wrongly hidden 0, wrongly shown 0, left to the original 3556; vertices 444852, wrong 0; trees 5454, wrong 0
+unset variables used 2 times

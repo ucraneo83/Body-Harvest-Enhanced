@@ -1,0 +1,9 @@
+outdoors after 28 presses, 1558 refreshes
+done: 3099 steps, boarded 0 types: none; put in directly: none
+interiors entered 14, left 14, without the walk to the door 0; boss 0 steps, parts killed 0, ending 0 steps; screens opened 0, 4 pictures
+memory used by scenes: 4036 scenes (1210 stored), 4032 checked (1206 stored), 897986 blocks, 265 changed too early at 4 addresses, 0 not checked; longest shadow model 154
+  changed: 0x8014d590 size 20 command 1f0 times 1 first at step 0
+  changed: 0x8009de50 size 10 command 103 times 88 first at step 897
+  changed: 0x8009de58 size 10 command 103 times 88 first at step 897
+  changed: 0x8009de68 size 10 command 103 times 88 first at step 897
+unset variables used 2 times

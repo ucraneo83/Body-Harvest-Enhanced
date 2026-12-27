@@ -1,0 +1,26 @@
+# Roadmap
+- [x] M0 ROM identification, segment map, frame limiter, timing model, patch pipeline
+- [x] M0 code base: the decompilation (user decision, 2026-12-21)
+- [x] M0 benchmark tool and Greece walk baseline
+- [x] M0 baselines for combat, vehicles, bosses and the other four eras (docs/ERA_TESTS.md)
+- [ ] M1 Expansion Pak detection, boot notice, move Z-buffer/pools, terrain light cache
+- [ ] M2 CPU savings at 20 FPS first; then the 30 FPS timing decision
+  - [x] POLL_PACING: -1.14 ms per frame (Greece walk)
+  - [x] Prototype: 30 pictures/s from 20 game steps/s (SMOOTH30, docs/smooth30.md)
+  - [x] Harvester arrival: 62 over-budget steps down to 5 (TERRAIN_CACHE, FAST_CULL, FAST_TERRAIN)
+  - [ ] Sound thread bursts, vehicles, radar and water (docs/PERFORMANCE.md)
+  - [x] All five eras and 47 vehicle types: gameplay identical to the original (docs/ERA_TESTS.md)
+  - [ ] Order hot functions to avoid instruction cache conflicts (docs/PERFORMANCE.md, up to ~0.6 ms per step)
+  - [x] SMOOTH30 in boss fights; going in and out of buildings; a long session: 50,202 steps identical to the original
+  - [ ] A whole mission from start to end; Rumble Pak
+  - [ ] Java: 81 slow steps left in the boss fight, 89 around buildings (the original has 412 and 84); 72 and 99 in ROM ec436618
+  - [ ] SMOOTH30 on a real console
+- [x] M3 controls and camera (docs/CONTROLS.md)
+  - [x] Five changes, Classic in the options identical to the original
+  - [ ] How it feels, with a real controller
+- [ ] M4 saves, checkpoints, guidance, difficulty (docs/PROGRESS.md): 1 to 7 built, 6 on 2026-12-24; open: 8 (checkpoint inside a stage)
+  - [ ] Check the Siberia Reactor save on the original (docs/RELATED.md)
+- [ ] M5 graphical polish
+- [ ] Aiming, second round (docs/CONTROLS.md, "Ideas for aiming"): even aiming and the slowdown on aliens are built; lock-on and guns that follow a target are not
+- [ ] M6 validation, hardware test, release
+- PC version for Windows and Steam Deck: scoped and dropped by the user on 2026-12-25

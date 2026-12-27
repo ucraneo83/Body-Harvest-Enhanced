@@ -1,0 +1,3 @@
+outdoors after 15 presses, 1815 refreshes
+done: 2151 steps, boarded 10 types: 1 2 4 7 8 a b d e f; put in directly: none
+self-check: terrain 674 runs (673 fading, 224 game-over tints), wrong points 0; sky colours wrong 0 of 63232; visibility 481651 tests, wrongly hidden 0, extra 1830; vertices 696924, wrong 0; trees 16092, wrong 0

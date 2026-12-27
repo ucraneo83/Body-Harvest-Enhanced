@@ -1,0 +1,3 @@
+outdoors after 21 presses, 1269 refreshes
+done: 2428 steps, boarded 13 types: 1 2 3 4 5 6 7 9 a b c e f; put in directly: none
+unset variables used 2 times

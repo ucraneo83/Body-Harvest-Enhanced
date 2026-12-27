@@ -1,0 +1,9 @@
+outdoors after 18 presses, 2133 refreshes
+done: 1165 steps, boarded 1 types: 13; put in directly: none
+memory used by scenes: 2288 scenes (842 stored), 2269 checked (823 stored), 379212 blocks, 27 changed too early at 6 addresses, 0 not checked; longest shadow model 150
+  changed: 0x8004f738 size 200 command 1f0 times 1 first at step 0
+  changed: 0x80261250 size 40 command 101 times 1 first at step 0
+  changed: 0x80260d50 size 40 command 101 times 1 first at step 0
+  changed: 0x802612a0 size 40 command 101 times 1 first at step 0
+  changed: 0x80260da0 size 40 command 101 times 1 first at step 0
+  changed: 0x80144470 size 20 command 1f0 times 22 first at step 101

@@ -1,0 +1,20 @@
+outdoors after 29 presses, 1600 refreshes
+done: 1755 steps, boarded 0 types: none; put in directly: none
+interiors entered 0, left 0, without the walk to the door 0; boss 1448 steps, parts killed 4, ending 45 steps; screens opened 0, 0 pictures
+memory used by scenes: 2602 scenes (1448 stored), 2508 checked (1355 stored), 623231 blocks, 259 changed too early at 15 addresses, 0 not checked; longest shadow model 99
+  changed: 0x80057748 size 200 command 1f0 times 1 first at step 0
+  changed: 0x8015d560 size 10 command 103 times 45 first at step 0
+  changed: 0x803a7c60 size 40 command 101 times 14 first at step 0
+  changed: 0x8015d580 size 10 command 103 times 17 first at step 0
+  changed: 0x8015d590 size 10 command 103 times 33 first at step 0
+  changed: 0x8015d550 size 10 command 103 times 30 first at step 0
+  changed: 0x8015d5a0 size 10 command 103 times 41 first at step 0
+  changed: 0x8015d570 size 10 command 103 times 15 first at step 0
+  changed: 0x8015d5b0 size 10 command 103 times 14 first at step 0
+  changed: 0x8015d5c0 size 10 command 103 times 20 first at step 0
+  changed: 0x8015d5d0 size 10 command 103 times 2 first at step 0
+  changed: 0x8015d5e0 size 10 command 103 times 2 first at step 0
+  changed: 0x8015d5f0 size 10 command 103 times 1 first at step 0
+  changed: 0x8015d600 size 10 command 103 times 2 first at step 0
+  changed: 0x8014d590 size 20 command 1f0 times 22 first at step 1448
+unset variables used 1 times

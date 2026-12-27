@@ -1,0 +1,8 @@
+{
+  "description": "Gameplay frame cap 3 VBlanks -> 2 (20 -> 30 FPS max). Logic is frame-locked, so gameplay runs up to 1.5x too fast. For measuring headroom only.",
+  "status": "experimental",
+  "edits": [
+    {"segment": "main", "vram": "0x8000FB18", "expect": ["24030003"], "write": ["24030002"],
+     "note": "scheduler thread 0x8000F6B0: minimum retraces per gameplay frame"}
+  ]
+}

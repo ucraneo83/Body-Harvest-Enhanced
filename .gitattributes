@@ -1,0 +1,8 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.patch text eol=lf -whitespace
+*.json text eol=lf
+*.md text eol=lf
+*.js text eol=lf
+*.bps binary
+*.txt text eol=lf

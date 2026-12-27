@@ -1,0 +1,2 @@
+outdoors after 15 presses, 1815 refreshes
+done: 2150 steps, boarded 10 types: 1 2 4 7 8 a b d e f; put in directly: none

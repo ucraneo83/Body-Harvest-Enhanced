@@ -1,0 +1,4 @@
+outdoors after 21 presses, 1269 refreshes
+done: 3099 steps, boarded 0 types: none; put in directly: none
+interiors entered 14, left 14, without the walk to the door 0; boss 0 steps, parts killed 0, ending 0 steps; screens opened 0, 4 pictures
+unset variables used 2 times

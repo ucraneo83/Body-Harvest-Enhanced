@@ -1,0 +1,20 @@
+start -5273,-7936 stage 0; nearest waves: #1 at -8832,-10112 dist 4171 [1300dd80d8800000000000000bff003f000000ff]
+  #30 at -9600,-14464 dist 7831 [0100da80c780000000000000ffff0080000000ff]
+  #43 at -14464,-11648 dist 9912 [0200c780d280000000000000ffff1e00000000ff]
+  #44 at -14464,-12672 dist 10339 [0900c780ce80000000000000ffff0000000000ff]
+  #144 at -15232,-14464 dist 11907 [0300c480c7800000000000c8ffff00bf000000ff]
+  #2 at -16256,-17536 dist 14587 [1400c080bb800000000001900e0a0000000000ff]
+  #45 at -20608,-11392 dist 15719 [0900af80d380000000000000ffff3c3f000000ff]
+  #38 at -11648,-23424 dist 16748 [0300d280a480000000000000ffff3cbf000000ff]
+vehicles: type 0 at -5273,-7936 dist 0; type 11 at -27008,2688 dist 24192; type 11 at 25728,6272 dist 34101; type 11 at 9344,-22400 dist 20563; type 11 at -15744,-20352 dist 16241; type 11 at -24448,-25216 dist 25812; type 11 at -27776,18560 dist 34762; type 11 at 5248,20352 dist 30181; type 11 at 17280,3456 dist 25266; type 11 at 18816,-13952 dist 24828; type 15 at -19840,12160 dist 24820; type 15 at 23680,7808 dist 32956; type 15 at -11392,19840 dist 28442; type 15 at 4224,1920 dist 13686; type 15 at -22656,-12672 dist 18016; type 15 at 19072,-6016 dist 24420; type 8 at 23168,26240 dist 44462; type 8 at 3712,384 dist 12245; type 8 at -10368,18816 dist 27232; type 4 at -21632,21632 dist 33791; type 4 at -2176,8832 dist 17051; type 4 at -19328,26240 dist 36953; type 1 at -20608,-13696 dist 16381; type 1 at -4736,26240 dist 34180; type 1 at -14208,21888 dist 31133; type 1 at 10624,11392 dist 25025; type 1 at 14720,-15744 dist 21463; type 1 at 24960,640 dist 31425; type 1 at -8320,-26240 dist 18555; type 14 at -6784,-13184 dist 5461; type 14 at -25472,-26752 dist 27605; type 14 at 4480,19328 dist 28955; type 14 at 11136,3712 dist 20122; type 14 at 22144,-13952 dist 28069; type 14 at -10880,-27264 dist 20124; type 14 at -22656,-14208 dist 18479; type 14 at -19840,8832 dist 22211; type 14 at -24448,22912 dist 36321; type 14 at -3968,24448 dist 32410; type 14 at 10624,-4992 dist 16167; type 14 at 10624,-14208 dist 17089; type 13 at 11648,22144 dist 34512; type 13 at 14976,21120 dist 35415; type 2 at 19328,-26496 dist 30816; type 2 at 19840,-26496 dist 31227; type 10 at 1408,22144 dist 30813; type 10 at 7808,-19328 dist 17346; type 10 at 17536,-1664 dist 23655
+t 0 pos -5273,-7936 target -8832,-10112 dist 4171 enemies 0 nearest 1000000000 mode 1
+t 2 pos -5708,-8082 target -8832,-10112 dist 3725 enemies 0 nearest 1000000000 mode 1
+t 4 pos -6211,-8279 target -8832,-10112 dist 3198 enemies 0 nearest 1000000000 mode 1
+t 6 pos -6684,-8479 target -8832,-10112 dist 2698 enemies 0 nearest 1000000000 mode 1
+t 8 pos -7181,-8706 target -8832,-10112 dist 2168 enemies 0 nearest 1000000000 mode 1
+t 10 pos -7616,-8930 target -8832,-10112 dist 1695 enemies 0 nearest 1000000000 mode 1
+t 18 pos -8067,-9199 target -8832,-10112 dist 1191 enemies 1 nearest 1191 mode 1
+t 20 pos -8067,-9199 target -8832,-10112 dist 1191 enemies 1 nearest 1191 mode 1
+t 22 pos -8067,-9199 target -8831,-10107 dist 1186 enemies 1 nearest 1186 mode 1
+t 24 pos -8067,-9199 target -8831,-10107 dist 1186 enemies 1 nearest 1186 mode 1
+self-check: runs 280 (fading 279), wrong points 0 of 101080; palettes 77, wrong colours 0 of 19712; original 11.13 ms, cached 1.58 ms per run; visibility tests 231831, wrongly hidden 0, extra 230; vertices 368388, wrong 0

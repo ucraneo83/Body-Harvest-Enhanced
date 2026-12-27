@@ -1,0 +1,12 @@
+original/
+builds/
+*.z64
+*.n64
+*.v64
+*.bin
+disassembly/out/
+__pycache__/
+*.eep
+*.sra
+*.fla
+benchmarks/out/

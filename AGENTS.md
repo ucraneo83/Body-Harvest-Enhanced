@@ -1,0 +1,25 @@
+# Working rules
+- Read docs/KNOWLEDGE.md first. Mark facts [V] only after checking them in this ROM.
+- Never commit ROMs or extracted assets. Never invent addresses or benchmark numbers.
+- Every edit in patches/*.json states the original bytes. Run build.py --selftest after tool changes.
+- WSL: disassembly venv at ~/bh/venv (splat64, spimdisasm, rabbitizer), mips-linux-gnu binutils.
+- Do not name a script after a Python standard module (a dis.py here broke argparse).
+- Source clone: ~/bh/decomp, branch `enhanced`. Commit there, then `tools/build_src.sh export`.
+- Judge speed only with `build_src.sh frames`, always with `original` in the same run. The ares profiler's totals are wrong (docs/BENCHMARKS.md).
+- Builds take seconds; a 3-ROM `frames 20` run takes about 9 minutes.
+- SMOOTH30 changes: rerun `motion`, `soak` and `combat` against a build without it, and look at the screenshots.
+- ares-test scripting: stick up is -1; the "none" renderer stalls the game; runs take 4 to 9 minutes, so start long ones in the background.
+- Full feature set: POLL_PACING SMOOTH30 TERRAIN_CACHE FAST_CULL FAST_TERRAIN TURRET_STEER AIM_CURVE VIEW_RESET FAST_CAMERA CONTROL_MENU SAFE_COLLISION (build name `enhanced`). `original` must still match retail.
+- Controls: `scenes.sh -k "orig classic enh" CONTROLS:1 CONTROLS:2 CONTROLS:3 CONTROLS:4`: classic must be IDENTICAL, enh differs. `STUCK:2`: orig must end STOPPED, enh done. Menus: `tools/keys.sh BUILD NAME key...`, then look at the pictures.
+- Replacing game code: add a TEST_COMPARE check that runs both versions and counts differences (see terrain.c).
+- To find hot spots use `tools/probe_run.sh "FEATURES" SECONDS`, then `tools/probe_report.py`; never add probes to the main clone.
+- Before calling a feature done: `build_src.sh era 1 2 3 4 5` (about an hour) must report IDENTICAL everywhere. If not, `tools/bisect_era.sh`.
+- `era` also compares the kept vehicle shadows and runs TEST_STALE: it must list no change with a command below 0x100. Memory the RCP reads must not change until a scene's last picture.
+- Interiors, bosses, long play, every vehicle driven: `tools/scenes.sh -j 6 INSIDE:1 BOSS:3 LONG:1 DRIVE:2 ...` (docs/ERA_TESTS.md). Run them all after changes to smooth.c, cull.c or terrain.c. A stale run takes 5 to 60 minutes: use the background.
+- The game reads variables it never set, some of them halves of addresses (docs/KNOWLEDGE.md). So every variable must stay 64 KB above its retail address: put new variables in src/bhe, never in the game's files. `build_src.sh build` checks it (tools/layout_check.py; needs build/original).
+- Never add locals or calls to an original function that reads an unset variable without checking that the stack slot stays the same.
+- A separate display list must start with the state the game's own list had at that point (projection scale, modes): see `projectionScale` in smooth.c.
+- A difference proves something only if the original agrees with itself under delays: `scenes.sh -k "orig delay longdelay enhlong"`. `scene_probe.sh` finds the feature, `scene_watch.sh` the memory, `cone_test.sh` checks FAST_CULL.
+- Before trusting a test, check in its log that the thing really happened (vehicles moved, doors opened, the boss died).
+- Speed differences below about 0.6 ms per step can come from code position alone (docs/PERFORMANCE.md).
+- Variables lie 64 KB higher in enhanced builds, code elsewhere: take addresses from the build's ELF, never from the symbol names.
