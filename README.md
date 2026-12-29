@@ -69,7 +69,7 @@ agree. Some documents and scripts still mention these files. With them, in WSL:
 
 ## Our code, and code from others
 Our own work (the changes to the game, the tools and the documents) was built with Claude, from Anthropic, under the maintainer's
-supervision. It may be used by asking for permission and quoting the source.
+supervision. What this project adds is licensed under PolyForm Noncommercial 1.0.0; see [LICENSE](LICENSE).
 
 The rest is not ours, and these terms do not cover it. The patch is built on the
 [Body Harvest decompilation](https://github.com/jaytheham/body-harvest-decompilation) by jaytheham and LunarLaurus. It has no license today. If
