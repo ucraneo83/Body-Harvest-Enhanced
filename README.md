@@ -22,6 +22,10 @@ whole mission, the Rumble Pak, real hardware.
 - Aiming with R reacts to small stick movements in all directions, on foot and with vehicle guns.
 - On foot, the camera starts turning faster.
 
+## AI disclosure
+
+What this project adds was written with Claude, an AI model from Anthropic, under the maintainer's supervision.
+
 ## How to play
 You need your own copy of the game and a console or emulator with the 8 MB Expansion Pak memory.
 1. Use the USA version as a `.z64` file, SHA-1 `bbb6666f5014a473747ee4145f036d9fb25d7348`. No ROM is offered here.
