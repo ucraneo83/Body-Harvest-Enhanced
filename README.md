@@ -4,8 +4,7 @@ Performance and quality-of-life patch for Body Harvest (USA, N64, 1998). Target:
 original hardware with the Expansion Pak. No ROM or game asset is stored in this repo.
 
 **Status: 30 pictures per second outdoors at the original's game speed, and fewer slow moments.** In the emulator 50,203
-game steps in all five eras (bosses, buildings, vehicles, a long session) play exactly like the original, apart from how fast Java's anti-aircraft gun turns. Not tested: a
-whole mission, the Rumble Pak, real hardware.
+game steps in all five eras (bosses, buildings, vehicles, a long session) play exactly like the original, apart from how fast Java's anti-aircraft gun turns. Not tested: the Rumble Pak, real hardware.
 
 **Saves and guidance** (docs/PROGRESS.md). Open a file, Options, "Enhancements" has the switches.
 - After Game Over: "Try Again" goes back to the last save at once.
